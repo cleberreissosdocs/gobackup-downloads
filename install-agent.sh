@@ -50,7 +50,7 @@ INSTALL_DIR="${INSTALL_DIR:-$HOME/gobackup-agent}"
 AGENT_HOSTNAME="${AGENT_HOSTNAME:-$(hostname -s 2>/dev/null || hostname)}"
 AGENT_WEB_PORT="${AGENT_WEB_PORT:-61081}"
 BACKUP_SOURCE_DIR="${BACKUP_SOURCE_DIR:-$INSTALL_DIR/backups}"
-GOBACKUP_REPO_URL="${GOBACKUP_REPO_URL:-https://github.com/cleberreissosdocs/gobackup.git}"
+GOBACKUP_REPO_URL="${GOBACKUP_REPO_URL:-https://github.com/cleberreissosdocs/gobackup-agent-linux.git}"
 GOBACKUP_REF="${GOBACKUP_REF:-main}"
 
 COMPOSE_FILE="docker-compose.agent.yml"
